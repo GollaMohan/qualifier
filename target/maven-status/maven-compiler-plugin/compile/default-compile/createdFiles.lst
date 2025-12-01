@@ -1,0 +1,8 @@
+com/bfh/qualifier/service/ProblemSolverService.class
+com/bfh/qualifier/service/WebhookService.class
+com/bfh/qualifier/startup/StartupRunner.class
+com/bfh/qualifier/service/SubmitService.class
+com/bfh/qualifier/QualifierApplication.class
+com/bfh/qualifier/model/FinalQueryRequest.class
+com/bfh/qualifier/model/WebhookResponse.class
+com/bfh/qualifier/config/AppConfig.class
